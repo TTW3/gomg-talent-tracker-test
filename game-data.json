@@ -1,6 +1,6 @@
 {
   "schema_version": 6,
-  "last_checked": "2026-12-17",
+  "last_checked": "2026-12-18",
   "character_source": "https://gomg-wiki.pages.dev/units/",
   "talent_source": "https://gomg-wiki.pages.dev/search-talent-new",
   "talent_index_source": "https://gomg-wiki.pages.dev/talent-search-index.js",
@@ -9165,7 +9165,7 @@
       "id": "talent_245",
       "name_en": "Dying Stars",
       "name_cn": "星光泯灭",
-      "effect_en": "[CN: 造成泯灭层数+4],[CN: 每名敌方目标目标使效果额外+1。]",
+      "effect_en": "Apply +4 Decay stacks. Effect +1 for each enemy.",
       "effect_cn": "造成泯灭层数+4，每名敌方目标目标使效果额外+1。",
       "tiers": [
         "Orange",
@@ -9203,7 +9203,7 @@
         ]
       },
       "name_source": "星光泯灭",
-      "description_en": "Deal +4 Annihilation stacks; increase this effect by 1 per enemy target.",
+      "description_en": "Apply +4 Decay stacks. Effect +1 for each enemy.",
       "rank": "Orange",
       "origin": "gomg-wiki-search-index",
       "legacy_source_id": "TF16001_004"
@@ -12719,7 +12719,7 @@
       "id": "talent_336",
       "name_en": "Innate Bloodthirst",
       "name_cn": "嗜血本能",
-      "effect_en": "[CN: 释放技能时每获得10点生命使自身造成失去生命额外+1。]",
+      "effect_en": "Deal +1 HP Loss per 10 HP gained when casting skills.",
       "effect_cn": "释放技能时每获得10点生命使自身造成失去生命额外+1。",
       "tiers": [
         "Orange",
@@ -12751,7 +12751,7 @@
         ]
       },
       "name_source": "嗜血本能",
-      "description_en": "When casting a Skill, deal +1 HP Loss per 10 HP gained.",
+      "description_en": "Deal +1 HP Loss per 10 HP gained when casting skills.",
       "rank": "Orange",
       "origin": "gomg-wiki-search-index",
       "legacy_source_id": "TF16402_004"
@@ -18616,7 +18616,7 @@
       "id": "talent_499",
       "name_en": "Status Reset",
       "name_cn": "状态刷新",
-      "effect_en": "[CN: 回合开始前使自身获得当前损伤50%的生命。]",
+      "effect_en": "Restore 50% of current HP lost at turn start.",
       "effect_cn": "回合开始前使自身获得当前损伤50%的生命。",
       "tiers": [
         "Orange"
@@ -18636,7 +18636,7 @@
         ]
       },
       "name_source": "状态刷新",
-      "description_en": "Before the turn starts, gain HP equal to 50% of current Damage Taken.",
+      "description_en": "Restore 50% of current HP lost at turn start.",
       "rank": "Orange",
       "origin": "gomg-wiki-search-index",
       "legacy_source_id": "TF15904_004"
