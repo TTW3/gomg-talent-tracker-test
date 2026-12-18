@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "https://gomg-wiki.pages.dev/",
-  "exportedAt": "2026-12-17T08:54:45.492228+00:00",
+  "exportedAt": "2026-12-18T08:50:32.846273+00:00",
   "profilesFound": 230,
   "profilesRead": 230,
   "failed": [],
@@ -614,7 +614,7 @@
         "id": "BD40946_000",
         "unlock": "UnlockStar 5",
         "effect": [
-          "[CN: 【增益】造成坚韧时目标每 10 点韧性损伤使其受到坚韧层数+ 1 。]",
+          "[Buff] When dealing Fortitude , every 10 Toughness damage the target takes grants it + 1 Fortitude stacks this time.",
           "(Value0=10, Value1=1.)"
         ]
       }
@@ -3296,7 +3296,7 @@
         "id": "BD10517",
         "unlock": "UnlockStar 3",
         "effect": [
-          "[CN: 【增伤】行动开始前如果本回合没受到攻击则使自身造成技能伤害+ 1 。]",
+          "[Skill] Deal + 1 skill DMG at action start if not attacked this turn.",
           "(Value0=1.)"
         ]
       },
@@ -4790,7 +4790,7 @@
         "id": "BD40945",
         "unlock": "UnlockStar 5",
         "effect": [
-          "[CN: 【增伤】目标每拥有 15 层诱导使自身对其造成技能伤害+ 1 。]",
+          "[DMG+] Deal + 1 skill DMG per 15 stacks of Taunt on target.",
           "(Value0=15, Value1=1.)"
         ]
       }
@@ -5006,7 +5006,7 @@
         "id": "BD40960",
         "unlock": "UnlockStar 5",
         "effect": [
-          "[CN: 【增益】战斗开始前使自身失去全部韧性],[CN: 并获得等量层数的成长。]",
+          "[Gain] Lose all Toughness at battle start and gain Growth stacks equal to lost amount.",
           "(Value0=0.)"
         ]
       }
@@ -5726,7 +5726,7 @@
         "id": "BD40947_001",
         "unlock": "UnlockStar 5",
         "effect": [
-          "[CN: 【行动】对敌方目标每造成 10 次坚韧使友方其他目标本回合额外行动次数+ 1 ],[CN: 每回合对多生效 1 次。]",
+          "[Action] After inflicting Fortitude on enemy targets 10 times, other allied targets gain + 1 Extra Action(s) this turn, up to 1 time(s) per turn.",
           "(Value0=10, Value1=1, Value2=1.)"
         ]
       }
@@ -7130,7 +7130,7 @@
         "id": "BD40960_000",
         "unlock": "UnlockStar 5",
         "effect": [
-          "[CN: 【增伤】每回合首次释放技能时造成伤害+ 200 %],[CN: 但释放技能后本回合无法进行额外行动。]",
+          "[DMG+] Deal + 200 % DMG on the first skill cast each turn, but cannot take extra actions this turn after casting skill.",
           "(Value0=200.)"
         ]
       }
@@ -7724,7 +7724,7 @@
         "id": "BD10560",
         "unlock": "UnlockStar 3",
         "effect": [
-          "[CN: 【属性】每 10 点魔力上限使自身行动回魔+ 1 。]",
+          "[Gain] + 1 Action Mana per 10 Max Mana .",
           "(Value0=10, Value1=1.)"
         ]
       },
@@ -7778,7 +7778,7 @@
         "id": "BD40997",
         "unlock": "UnlockStar 5",
         "effect": [
-          "[CN: 【增益】友方全体目标反伤生效限制+ 10 %。]",
+          "[Buff] All allies' Thorns effect cap + 10 %.",
           "(Value0=10.)"
         ]
       }
